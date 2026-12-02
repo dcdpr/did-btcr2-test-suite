@@ -88,7 +88,7 @@ DID: `did:btcr2:x1q359fq2nww7hgypedz5qnfmylanzw2p62z7lzm8agctugthkgp9uwprq8hr`
 
 ### 05-x1-no-beacon
 
-Base resolution: x1 (external-type) DID with NO beacon services in the document, no updates. Genesis doc delivered via sidecar. Mirrors danubetech example 5 (CAS-delivered genesis); our vector uses sidecar delivery so the vector is self-contained.
+Base resolution: x1 (external-type) DID with NO beacon services in the document, no updates. Genesis doc delivered via CAS. Mirrors danubetech example 5.
 
 DID: `did:btcr2:x1qnh3j3xa57gnf6lkshvztp4tngeqhsy3n7qhfc9n995ww99q6ne2qyr97z7`
 
